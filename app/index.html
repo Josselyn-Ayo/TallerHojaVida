@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hoja de Vida - Alan Logroño</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-primary-container": "#233d29",
+                "on-surface": "#1b1c1c",
+                "surface-container": "#efeded",
+                "error": "#ba1a1a",
+                "surface-container-highest": "#e4e2e2",
+                "surface-variant": "#e4e2e2",
+                "surface-container-lowest": "#ffffff",
+                "on-secondary": "#ffffff",
+                "on-secondary-fixed": "#2f1314",
+                "tertiary-fixed": "#e4e2de",
+                "on-primary-fixed-variant": "#334d38",
+                "primary-fixed-dim": "#b0ceb2",
+                "primary-fixed": "#cceace",
+                "on-tertiary-fixed-variant": "#474744",
+                "on-error": "#ffffff",
+                "tertiary": "#5e5e5c",
+                "inverse-primary": "#b0ceb2",
+                "surface-container-high": "#eae8e7",
+                "surface-bright": "#fbf9f8",
+                "secondary-fixed-dim": "#ecbbba",
+                "on-tertiary-container": "#373835",
+                "surface-dim": "#dbd9d9",
+                "on-primary": "#ffffff",
+                "on-secondary-fixed-variant": "#603d3e",
+                "on-error-container": "#93000a",
+                "on-secondary-container": "#795354",
+                "surface-container-low": "#f5f3f3",
+                "secondary": "#7b5455",
+                "secondary-fixed": "#ffdad9",
+                "on-surface-variant": "#424842",
+                "tertiary-container": "#a2a19d",
+                "on-primary-fixed": "#07200f",
+                "primary-container": "#8ba88e",
+                "outline-variant": "#c2c8c0",
+                "inverse-surface": "#303030",
+                "on-tertiary-fixed": "#1b1c1a",
+                "surface-tint": "#4a654e",
+                "background": "#fbf9f8",
+                "secondary-container": "#fdcbcb",
+                "primary": "#4a654e",
+                "outline": "#737972",
+                "surface": "#fbf9f8",
+                "tertiary-fixed-dim": "#c8c6c3",
+                "on-background": "#1b1c1c",
+                "inverse-on-surface": "#f2f0f0",
+                "error-container": "#ffdad6",
+                "on-tertiary": "#ffffff"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "margin-mobile": "20px",
+                "container-max-width": "1200px",
+                "gutter": "24px",
+                "stack-sm": "8px",
+                "margin-desktop": "64px",
+                "stack-md": "16px",
+                "stack-lg": "32px",
+                "unit": "8px",
+                "section-gap": "80px"
+            },
+            "fontFamily": {
+                "display": ["Plus Jakarta Sans"],
+                "body-lg": ["Work Sans"],
+                "label-md": ["Work Sans"],
+                "headline-lg": ["Plus Jakarta Sans"],
+                "headline-md": ["Plus Jakarta Sans"],
+                "headline-lg-mobile": ["Plus Jakarta Sans"],
+                "label-sm": ["Work Sans"],
+                "body-md": ["Work Sans"]
+            },
+            "fontSize": {
+                "display": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                "headline-lg": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                "headline-lg-mobile": ["28px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.04em", "fontWeight": "600"}],
+                "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body {
+            background-color: #fbf9f8; /* Cream base from design system */
+            color: #1b1c1c;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .ambient-shadow {
+            box-shadow: 0 20px 40px -10px rgba(74, 101, 78, 0.08);
+        }
+        .soft-glass {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(12px);
+        }
+        section {
+            margin-bottom: 80px; /* section-gap */
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md antialiased">
+<!-- Top Navigation Shell -->
+<nav class="fixed top-0 w-full bg-surface/60 backdrop-blur-md z-50">
+<div class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max-width mx-auto">
+<span class="font-display text-headline-md font-bold text-primary">SerenePortfolio</span>
+<div class="hidden md:flex gap-stack-lg items-center">
+<a class="font-display text-label-md text-primary border-b-2 border-primary pb-1" href="#perfil">Profile</a>
+<a class="font-display text-label-md text-tertiary hover:text-primary transition-colors" href="#experiencia">Experience</a>
+<a class="font-display text-label-md text-tertiary hover:text-primary transition-colors" href="#educacion">Education</a>
+<a class="font-display text-label-md text-tertiary hover:text-primary transition-colors" href="#habilidades">Skills</a>
+<a class="font-display text-label-md text-tertiary hover:text-primary transition-colors" href="#contacto">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-3 rounded-full font-display text-label-md active:scale-95 transition-transform hover:opacity-90">
+                Download CV
+            </button>
+</div>
+</nav>
+<main class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop pt-32 pb-section-gap">
+<!-- Hero Section -->
+<header class="flex flex-col md:flex-row items-center gap-12 mb-section-gap">
+<div class="w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden ambient-shadow border-8 border-white shrink-0">
+    <img class="w-full h-full object-cover" src="https://i.postimg.cc/zDyNsGdG/estu.png" alt="Foto de perfil de Alan Logroño" loading="lazy" onerror="console.error('No se pudo cargar https://i.postimg.cc/zDyNsGdG/estu.png');this.src='https://via.placeholder.com/300x300?text=Alan+Logro%C3%B1o';" />
+</div>
+<div class="text-center md:text-left">
+<h1 class="font-display text-display text-primary mb-2">Alan Logroño</h1>
+<p class="font-display text-headline-md text-secondary opacity-80 mb-6">Tecnologo en Desarrollo de Software</p>
+<div class="flex flex-wrap justify-center md:justify-start gap-4">
+<span class="bg-primary/10 text-primary px-4 py-1 rounded-full text-label-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">location_on</span> Quito, Ecuador
+                    </span>
+<span class="bg-secondary/10 text-secondary px-4 py-1 rounded-full text-label-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">work</span> 2+ años de experiencia
+                    </span>
+</div>
+</div>
+</header>
+<!-- Professional Profile (Bento Grid Style) -->
+<section id="perfil">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-stack-lg">
+<div class="md:col-span-2 bg-surface-container-lowest p-stack-lg rounded-xl ambient-shadow">
+<h2 class="font-display text-headline-lg text-primary mb-stack-md flex items-center gap-3">
+<span class="material-symbols-outlined">person</span> Perfil Profesional
+                    </h2>
+<p class="font-body-lg text-body-lg text-on-surface/80">
+Tecnólogo en Desarrollo de Software apasionado por crear soluciones tecnológicas eficientes, escalables y orientadas a las necesidades del usuario. Me especializo en desarrollo de aplicaciones, diseño e implementación de bases de datos, desarrollo web y buenas prácticas de programación. Mi enfoque combina el pensamiento analítico, la resolución de problemas y la innovación tecnológica para transformar requerimientos complejos en soluciones funcionales, intuitivas y de alto impacto.
+                    </p>
+</div>
+<div class="bg-primary text-on-primary p-stack-lg rounded-xl ambient-shadow flex flex-col justify-center text-center">
+<span class="font-display text-display leading-none">150+</span>
+<span class="font-display text-label-md uppercase tracking-widest mt-2">Proyectos Completados</span>
+</div>
+</div>
+</section>
+<!-- Experience -->
+<section id="experiencia">
+<h2 class="font-display text-headline-lg text-primary mb-stack-lg flex items-center gap-3">
+<span class="material-symbols-outlined">history_edu</span> Experiencia Laboral
+            </h2>
+<div class="space-y-stack-lg">
+<!-- TechNova -->
+<div class="group relative bg-surface-container-lowest p-stack-lg rounded-xl ambient-shadow transition-all duration-300 hover:-translate-y-1">
+<div class="flex flex-col md:flex-row justify-between mb-stack-md">
+<div>
+<h3 class="font-display text-headline-md text-on-surface">TechNova Solutions</h3>
+<p class="font-display text-label-md text-secondary">Lead UX Designer | 2021 — Presente</p>
+</div>
+<span class="text-label-sm text-tertiary bg-surface-container px-3 py-1 rounded-full self-start mt-2 md:mt-0">Remoto</span>
+</div>
+<ul class="space-y-2 text-on-surface/70">
+<li class="flex gap-2">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0">check_circle</span>
+                            Liderazgo del rediseño integral de la plataforma SaaS principal, resultando en un incremento del 24% en la retención de usuarios.
+                        </li>
+<li class="flex gap-2">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0">check_circle</span>
+                            Creación y mantenimiento del sistema de diseño corporativo "NovaUI" en Figma para equipos cross-functional.
+                        </li>
+</ul>
+</div>
+<!-- Global Retail Group -->
+<div class="group relative bg-surface-container-lowest p-stack-lg rounded-xl ambient-shadow transition-all duration-300 hover:-translate-y-1">
+<div class="flex flex-col md:flex-row justify-between mb-stack-md">
+<div>
+<h3 class="font-display text-headline-md text-on-surface">Global Retail Group</h3>
+<p class="font-display text-label-md text-secondary">Senior Product Designer | 2018 — 2021</p>
+</div>
+<span class="text-label-sm text-tertiary bg-surface-container px-3 py-1 rounded-full self-start mt-2 md:mt-0">Híbrido</span>
+</div>
+<ul class="space-y-2 text-on-surface/70">
+<li class="flex gap-2">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0">check_circle</span>
+                            Optimización del flujo de checkout móvil, reduciendo el abandono de carrito en un 15% anual.
+                        </li>
+<li class="flex gap-2">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0">check_circle</span>
+                            Conducción de más de 50 sesiones de user testing para validar nuevas funcionalidades de IA aplicada al retail.
+                        </li>
+</ul>
+</div>
+<!-- Creativa Digital -->
+<div class="group relative bg-surface-container-lowest p-stack-lg rounded-xl ambient-shadow transition-all duration-300 hover:-translate-y-1">
+<div class="flex flex-col md:flex-row justify-between mb-stack-md">
+<div>
+<h3 class="font-display text-headline-md text-on-surface">Creativa Digital Agency</h3>
+<p class="font-display text-label-md text-secondary">UI/UX Designer | 2015 — 2018</p>
+</div>
+<span class="text-label-sm text-tertiary bg-surface-container px-3 py-1 rounded-full self-start mt-2 md:mt-0">Presencial</span>
+</div>
+<p class="text-on-surface/70">
+                        Desarrollo de interfaces visuales para clientes Fortune 500 en sectores de banca, salud y tecnología. Colaboración directa con equipos de desarrollo Front-End para asegurar la fidelidad del diseño.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Skills & Education (Two Columns) -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-section-gap">
+<!-- Education -->
+<section id="educacion">
+<h2 class="font-display text-headline-lg text-primary mb-stack-lg flex items-center gap-3">
+<span class="material-symbols-outlined">school</span> Educación
+                </h2>
+<div class="space-y-stack-md">
+<div class="bg-surface-container-low p-6 rounded-xl border-l-4 border-primary">
+<h4 class="font-display text-label-md font-bold text-on-surface">Bachillerato General Unificado</h4>
+<p class="text-body-md text-secondary">Unidad Educativa Fiscomisional "Don Bosco" la tola</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl border-l-4 border-secondary">
+<h4 class="font-display text-label-md font-bold text-on-surface">Tecnologo en Desarrollo de Software</h4>
+<p class="text-body-md text-secondary">Escuela Politecnica Nacional</p>
+</div>
+</div>
+</section>
+<!-- Skills -->
+<section id="habilidades">
+<h2 class="font-display text-headline-lg text-primary mb-stack-lg flex items-center gap-3">
+<span class="material-symbols-outlined">architecture</span> Habilidades
+                </h2>
+<div class="flex flex-wrap gap-3">
+<!-- Soft Skills -->
+<span class="bg-primary/5 text-primary border border-primary/20 px-4 py-2 rounded-full text-label-sm">Product Strategy</span>
+<span class="bg-primary/5 text-primary border border-primary/20 px-4 py-2 rounded-full text-label-sm">User Research</span>
+<span class="bg-primary/5 text-primary border border-primary/20 px-4 py-2 rounded-full text-label-sm">Design Systems</span>
+<span class="bg-primary/5 text-primary border border-primary/20 px-4 py-2 rounded-full text-label-sm">Wireframing</span>
+<span class="bg-primary/5 text-primary border border-primary/20 px-4 py-2 rounded-full text-label-sm">High-Fidelity Prototyping</span>
+<span class="bg-primary/5 text-primary border border-primary/20 px-4 py-2 rounded-full text-label-sm">Figma Master</span>
+<span class="bg-primary/5 text-primary border border-primary/20 px-4 py-2 rounded-full text-label-sm">Adobe Creative Suite</span>
+<span class="bg-primary/5 text-primary border border-primary/20 px-4 py-2 rounded-full text-label-sm">Interaction Design</span>
+<span class="bg-secondary/10 text-secondary border border-secondary/20 px-4 py-2 rounded-full text-label-sm">Web Accessibility (WCAG)</span>
+<span class="bg-secondary/10 text-secondary border border-secondary/20 px-4 py-2 rounded-full text-label-sm">React (Basics)</span>
+<span class="bg-secondary/10 text-secondary border border-secondary/20 px-4 py-2 rounded-full text-label-sm">Tailwind CSS</span>
+</div>
+</section>
+</div>
+<!-- Contact Form / CTA -->
+<section class="bg-secondary-container/30 p-12 rounded-3xl text-center" id="contacto">
+<h2 class="font-display text-headline-lg text-secondary mb-4">¿Hablamos de tu próximo proyecto?</h2>
+<p class="text-body-lg text-on-surface/80 max-w-2xl mx-auto mb-stack-lg">
+                Estoy disponible para oportunidades freelance, consultorías o posiciones de liderazgo a tiempo completo en equipos con propósito.
+            </p>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="bg-primary text-on-primary px-8 py-4 rounded-full font-display text-label-md flex items-center gap-2 active:scale-95 transition-all" href="mailto:hola@elenarodriguez.com">
+<span class="material-symbols-outlined">mail</span> Enviar Email
+                </a>
+<a class="bg-white text-secondary border border-secondary/20 px-8 py-4 rounded-full font-display text-label-md flex items-center gap-2 active:scale-95 transition-all" href="#">
+<span class="material-symbols-outlined">calendar_month</span> Agendar Llamada
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low w-full py-section-gap">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop max-w-container-max-width mx-auto gap-stack-md">
+<div class="text-center md:text-left">
+<p class="font-display text-headline-sm text-primary mb-2">Elena Rodriguez</p>
+<p class="font-body-md text-body-md text-tertiary">© 2024 SerenePortfolio. Diseñado con mindfulness.</p>
+</div>
+<div class="flex gap-stack-lg">
+<a class="text-tertiary hover:text-primary transition-colors duration-300" href="#">LinkedIn</a>
+<a class="text-tertiary hover:text-primary transition-colors duration-300" href="#">GitHub</a>
+<a class="text-tertiary hover:text-primary transition-colors duration-300" href="#">Dribbble</a>
+</div>
+</div>
+</footer>
+<!-- Micro-interaction Script -->
+<script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple scroll spy for navigation active state
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('nav a');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= (sectionTop - 150)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-primary', 'border-b-2', 'border-primary', 'pb-1');
+                link.classList.add('text-tertiary');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('text-primary', 'border-b-2', 'border-primary', 'pb-1');
+                    link.classList.remove('text-tertiary');
+                }
+            });
+        });
+    </script>
+</body></html>
